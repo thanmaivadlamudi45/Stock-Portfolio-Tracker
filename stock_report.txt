@@ -1,0 +1,6 @@
+===== STOCK INVESTMENT REPORT =====
+
+AAPL | Quantity: 3 | Price: $180 | Value: $540
+TSLA | Quantity: 1 | Price: $250 | Value: $250
+
+Total Investment Value = $790
